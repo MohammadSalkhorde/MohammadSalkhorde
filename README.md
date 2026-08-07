@@ -24,8 +24,8 @@
 
 ## 🌟 Featured Production Projects
 
-### 📈 [Smart Trade Dashboard – Advanced Copy-Trading Architecture](https://github.com/MohammadSalkhorde/smart-trade-dashboard)
-> **Client Enterprise Platform | Private Repository**
+### 📈 [Smart Trade Dashboard – Live Platform](https://platformcopytrade.com)
+> **🔒 Private Repository | Live Website: [platformcopytrade.com](https://platformcopytrade.com)**
 > **Tech Stack:** Python 3.12, Django 6.0, Chart.js, PostgreSQL, JavaScript ES6
 
 An enterprise-grade, high-performance copy-trading simulation platform inspired by tier-1 crypto exchanges (BingX/Bitget). Designed with real-time matrix analytics, risk vectoring, and dynamic PnL calculations.
@@ -35,8 +35,8 @@ An enterprise-grade, high-performance copy-trading simulation platform inspired 
 
 ---
 
-### 🏡 [Amooja (عموجا) – Specialized Accommodation Booking System](https://github.com/MohammadSalkhorde/amoja)
-> **Client Production Platform | Private Repository**
+### 🏡 [Amooja (عموجا) – Live Booking System](https://amoja.ir)
+> **🔒 Private Repository | Live Website: [amoja.ir](https://amoja.ir)**
 > **Tech Stack:** Python 3.11+, Django 6.1, Google GenAI SDK (Gemini 3.5 Flash), Bootstrap 5
 
 A specialized online platform for searching, listing, and booking villas, suites, and furnished apartments in Shiraz, powered by an embedded AI assistant.
@@ -47,7 +47,7 @@ A specialized online platform for searching, listing, and booking villas, suites
 ---
 
 ### 🤖 [Eazy Python AI – Smart Content Bot for Telegram](https://github.com/MohammadSalkhorde/eazy-python-ai-bot)
-> **Public Repository | Open Source**
+> **🌐 Public Repository | Open Source**
 > **Tech Stack:** Python 3.9+, aiogram, Google Gemini AI, MySQL, SQLAlchemy, APScheduler
 
 An automated, AI-powered Telegram content engine designed to schedule, generate, and publish tailored marketing, educational, and news content directly to channels.
@@ -95,17 +95,6 @@ An automated, AI-powered Telegram content engine designed to schedule, generate,
 - **Git, GitHub & GitLab Training** — *FaraDars* [(Verify Credential)](https://faradars.org/verify/44B7B455)
 - **Advanced Django Framework Certificate** — *Darsman Academy (ID: 0009053580)*
 - **Advanced Python Certificate** — *Darsman Academy (ID: 0008053580)*
-
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-
-![Mohammad's GitHub Stats](https://github-readme-stats.vercel.app/api?username=MohammadSalkhorde&show_icons=true&theme=dark&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MohammadSalkhorde&layout=compact&theme=dark&hide_border=true)
-
-</div>
 
 ---
 
