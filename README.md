@@ -1,107 +1,123 @@
 # 👋 Hi, I'm Mohammad Salkhorde
+### **Python / Django Backend Engineer & Software Architect**
 
-Python / Django Backend Developer — building scalable web applications and REST APIs. Currently expanding frontend expertise with React to grow into a full-stack developer.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammad-salkhorde-a13767385)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://mohammad-salkhorde.ir)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:m.salkhorde444@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MohammadSalkhorde)
 
-> “Passionate about building maintainable, scalable, and secure web applications with modern tech stacks.”
-
----
-
-## 🛠 Tech Stack & Tools
-
-| Backend | Frontend | Database | DevOps / Others |
-|--------|---------|---------|----------------|
-| Python 🐍 | HTML5 | MySQL 🗄 | Git 🔧 |
-| Django 🌐 | CSS3 | MongoDB 🗄 | Docker 🐳 |
-| Django REST Framework 🔗 | JavaScript (ES6) | Redis ⚡ | .env / API Integration |
+> *"Focused on engineering robust, high-concurrency backend architectures, integrating cutting-edge AI services, and deploying production-ready Web & Telegram ecosystems."*
 
 ---
 
-## 🚀 Featured Projects
+## 🛠 Tech Stack & Core Competencies
 
-### 1️⃣ [ProShop – Professional E-commerce Platform](https://github.com/MohammadSalkhorde/shop_project)
-**Tech:** Django, Django REST Framework, MySQL, ZarinPal, Kavenegar API  
-**Overview:** Fully-featured e-commerce platform with SMS-based authentication, shopping cart, checkout, and admin dashboard. Designed for production-level e-commerce systems.  
-**Highlights:**  
-- Modular DRF architecture for maintainability  
-- SMS-based authentication via Kavenegar API  
-- Integrated ZarinPal Payment Gateway  
-- Admin dashboard for products, orders, discounts  
-- Clean, scalable, and production-ready  
-
-### 2️⃣ [Online Supermarket – SuperShop](https://github.com/MohammadSalkhorde/online-supermarket)
-**Tech:** Django, Python, MySQL  
-**Overview:** Online supermarket platform for product browsing, ordering, and admin management. Includes SMS-based authentication and fully functional user panel.  
-**Highlights:**  
-- User registration with SMS authentication  
-- Categorized products with search & filtering  
-- Shopping cart and order tracking  
-- Admin panel for managing products, categories, and orders  
-
-### 3️⃣ [NumberPro – Virtual Number Management Panel](https://github.com/MohammadSalkhorde/NumberPro)
-**Tech:** Django 5, Python, MySQL, NumberLand API  
-**Overview:** Modern, responsive panel for resellers to manage virtual numbers manually. Admin login system, organized interface, and RTL-compatible. Easily extendable to a fully automated system in future.  
-**Highlights:**  
-- Admin login and secure session management  
-- Fetch and manage virtual numbers from NumberLand API  
-- Clean, modular, and scalable architecture  
-- Responsive and modern UI design  
-- Ready for production deployment
-
-### 4️⃣ [Bagh Ferdows Tehran Website](https://github.com/MohammadSalkhorde/bagh-ferdows-website)
-**Tech:** Django, HTML, CSS, JavaScript  
-**Overview:** Dynamic tourism website showcasing historical and cultural attractions of Bagh Ferdows. Users can register, submit content, book tickets, all manageable via Django Admin.  
-**Highlights:**  
-- User registration and content management  
-- Interactive booking system  
-- Fully manageable via Django Admin panel  
-
-### 5️⃣ [Personal Portfolio Website](https://github.com/MohammadSalkhorde/portfolio)
-**Tech:** Django, HTML, CSS, JavaScript  
-**Overview:** Responsive portfolio site highlighting skills, projects, and services. Includes dark mode, smooth transitions, and interactive UI.  
-**Highlights:**  
-- Responsive, mobile-friendly design  
-- Interactive project modals and animations  
-- Smooth scrolling navigation with Scrollspy  
-- Contact form with validation  
+| Domain | Technologies & Tools |
+| :--- | :--- |
+| **Backend & Core** | `Python` `Django` `Django REST Framework (DRF)` `Celery` |
+| **Databases & Caching** | `PostgreSQL` `MySQL` `Redis` `SQLite` |
+| **AI Integration** | `Google Gemini API (GenAI SDK)` `Sonar Pro AI` |
+| **DevOps & Server** | `Linux Administration` `Docker` `Nginx` `Gunicorn` `Cloudflare (SSL/DNS)` `Git/GitHub` |
+| **Frontend & Visualization** | `HTML5` `CSS3` `JavaScript (ES6+)` `Bootstrap 5` `Chart.js` |
 
 ---
 
-## 🎓 Certificates
+## 🌟 Featured Production Projects
 
-- Git, GitHub & GitLab Training Certificate | Oct 2025  
-  FaraDars | online  
-  [Credential Link](https://faradars.org/verify/44B7B455)
+### 📈 [Smart Trade Dashboard – Advanced Copy-Trading Architecture](https://github.com/MohammadSalkhorde/smart-trade-dashboard)
+> **Client Enterprise Platform | Private Repository**
+> **Tech Stack:** Python 3.12, Django 6.0, Chart.js, PostgreSQL, JavaScript ES6
 
-- Store Project Certificate | Jan 2025  
-  Darsman | online  
-  Credential ID: 0010053580
-
-- Advanced Django Framework Certificate | Nov 2024  
-  Darsman | online  
-  Credential ID: 0009053580
-
-- Advanced Python Certificate | Sep 2024  
-  Darsman | online  
-  Credential ID: 0008053580
-
-- Computer Science Fundamentals Certificate | Oct 2024  
-  Harvard University | online  
-  [Credential Link](https://cs50.harvard.edu/certificates/13706a13-8d20-4b62-9227-203fb5d26c6c)
-
-- Python Certificate | Feb 2024  
-  Harvard University | online  
-  [Credential Link](https://cs50.harvard.edu/certificates/99bf8acd-50ae-43bb-b4c7-bad96d506c3c)
-
+An enterprise-grade, high-performance copy-trading simulation platform inspired by tier-1 crypto exchanges (BingX/Bitget). Designed with real-time matrix analytics, risk vectoring, and dynamic PnL calculations.
+- **Mathematical PnL Persistence Logic:** Implemented Proportional Scaling Adjustment Protocols for dynamic investment recalculations.
+- **Concurrency & Thread Safety:** Utilized row-level database locking (`select_for_update()`) and atomic transactions to eliminate race conditions and double-spending vectors.
+- **Dynamic Interactive Canvas:** Integrated `Chart.js` with admin node-dragging capabilities connected to custom Django `JSONField` architectures.
 
 ---
 
-## 📫 Contact
+### 🏡 [Amooja (عموجا) – Specialized Accommodation Booking System](https://github.com/MohammadSalkhorde/amoja)
+> **Client Production Platform | Private Repository**
+> **Tech Stack:** Python 3.11+, Django 6.1, Google GenAI SDK (Gemini 3.5 Flash), Bootstrap 5
 
-- **Email:** m.salkhorde444@gmail.com  
-- **LinkedIn:** [linkedin.com/in/mohammad-salkhorde-a13767385](https://www.linkedin.com/in/mohammad-salkhorde-a13767385)  
-- **Portfolio:** [https://mohammad-salkhorde.ir](https://mohammad-salkhorde.ir)  
-- **GitHub:** [https://github.com/MohammadSalkhorde](https://github.com/MohammadSalkhorde)
+A specialized online platform for searching, listing, and booking villas, suites, and furnished apartments in Shiraz, powered by an embedded AI assistant.
+- **AI Support Assistant ("عموجی"):** Integrated Google Gemini 3.5 Flash model with custom system prompts to provide real-time automated customer support and travel guidance.
+- **Modular Django Architecture:** Granular separation of concerns with decoupled apps for authentication, properties, bookings, and core AI endpoints.
+- **Responsive Interface:** Designed with Bootstrap 5 for seamless cross-device mobile and desktop access.
 
 ---
 
-> Open to freelance and remote opportunities — feel free to reach out for collaborations or project discussions.
+### 🤖 [Eazy Python AI – Smart Content Bot for Telegram](https://github.com/MohammadSalkhorde/eazy-python-ai-bot)
+> **Public Repository | Open Source**
+> **Tech Stack:** Python 3.9+, aiogram, Google Gemini AI, MySQL, SQLAlchemy, APScheduler
+
+An automated, AI-powered Telegram content engine designed to schedule, generate, and publish tailored marketing, educational, and news content directly to channels.
+- **Automated Scheduling Engine:** Integrated APScheduler for multi-interval post scheduling and analytics tracking.
+- **Multi-Niche & Multi-Style Generation:** Configured Google Gemini API prompts for 4 content generation archetypes across various industries.
+- **Secure State Machine:** Managed multi-step user onboarding and settings persistence using SQLAlchemy ORM.
+
+---
+
+## 📦 Other Notable Open-Source Projects
+
+<details>
+<summary><b>🛒 ProShop – Full-Featured E-Commerce API</b></summary>
+<br>
+
+- **Tech Stack:** Django, Django REST Framework (DRF), MySQL, ZarinPal Gateway, Kavenegar SMS API
+- **Key Features:** Modular DRF architecture, OTP phone authentication, payment gateway pipeline, and administrative dashboards.
+- **Link:** [View Repository](https://github.com/MohammadSalkhorde/shop_project)
+</details>
+
+<details>
+<summary><b>🥦 SuperShop – Online Grocery System</b></summary>
+<br>
+
+- **Tech Stack:** Django, Python, MySQL, Bootstrap
+- **Key Features:** Categorized search/filtering, shopping cart workflows, SMS authentication, and localized order tracking.
+- **Link:** [View Repository](https://github.com/MohammadSalkhorde/online-supermarket)
+</details>
+
+<details>
+<summary><b>📱 NumberPro – Virtual Number Panel</b></summary>
+<br>
+
+- **Tech Stack:** Django 5, NumberLand API, MySQL, RTL UI
+- **Key Features:** Third-party API integration for virtual number fetching, admin session controls, and resilient session state handling.
+- **Link:** [View Repository](https://github.com/MohammadSalkhorde/NumberPro)
+</details>
+
+---
+
+## 🎓 Certifications & Continuous Learning
+
+- **CS50x: Introduction to Computer Science** — *Harvard University* [(Verify Credential)](https://cs50.harvard.edu/certificates/13706a13-8d20-4b62-9227-203fb5d26c6c)
+- **CS50P: Programming with Python** — *Harvard University* [(Verify Credential)](https://cs50.harvard.edu/certificates/99bf8acd-50ae-43bb-b4c7-bad96d506c3c)
+- **Git, GitHub & GitLab Training** — *FaraDars* [(Verify Credential)](https://faradars.org/verify/44B7B455)
+- **Advanced Django Framework Certificate** — *Darsman Academy (ID: 0009053580)*
+- **Advanced Python Certificate** — *Darsman Academy (ID: 0008053580)*
+
+---
+
+## 📈 GitHub Stats
+
+<div align="center">
+
+![Mohammad's GitHub Stats](https://github-readme-stats.vercel.app/api?username=MohammadSalkhorde&show_icons=true&theme=dark&hide_border=true&count_private=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MohammadSalkhorde&layout=compact&theme=dark&hide_border=true)
+
+</div>
+
+---
+
+## 📬 Connect with Me
+
+- **Email:** [m.salkhorde444@gmail.com](mailto:m.salkhorde444@gmail.com)
+- **LinkedIn:** [Mohammad Salkhorde](https://www.linkedin.com/in/mohammad-salkhorde-a13767385)
+- **Telegram:** [@md80b](https://t.me/md80b)
+- **Portfolio Website:** [mohammad-salkhorde.ir](https://mohammad-salkhorde.ir)
+
+---
+
+<div align="center">
+  <sub>Open to complex backend engineering, remote contract work, and AI integration projects.</sub>
+</div>
