@@ -1,115 +1,107 @@
 <div align="center">
 
-# محمد سالخورده (`Mohammad Salkhorde`)
-### توسعه‌دهنده ارشد بک‌اند پایتون و جنگو | مهندس نرم‌افزار (شرکتی و فریلنسری)
+<img src="./assets/header.svg" alt="Mohammad Salkhorde — Python Backend Developer" width="100%">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammad-salkhorde-a13767385)
+<br>
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mohammad-salkhorde.ir)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MohammadSalkhorde)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/mohammad-salkhorde-a13767385)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/md80b)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:m.salkhorde444@gmail.com)
-
-> طراحی و پیاده‌سازی سامانه‌های بک‌اند پایدار با همزمانی بالا، یکپارچه‌سازی سرویس‌های هوش مصنوعی، پیاده‌سازی درگاه‌های پرداخت و وب‌هوک، و استقرار حرفه‌ای روی سرورهای لینوکسی و تلگرام.
 
 </div>
 
----
+## About
 
-## 📊 داشبورد وضعیت حرفه‌ای
+I have been programming in Python for **4+ years** and build backend systems with Django. My focus is the part that must not break: payments, webhooks, concurrent transactions and production deployment.
 
-| شاخص / بخش | وضعیت فعلی | تمرکز اجرایی |
-| :--- | :--- | :--- |
-| **نقش سازمانی** | توسعه‌دهنده بک‌اند (شرکتی) | معماری API، بانک داده، کوئری‌های بهینه و پایداری سرویس |
-| **پروژه‌های فریلنسری** | فعال (`@md80b`) | طراحی بک‌اند اختصاصی، ربات تلگرام، وب‌اسکرپر و درگاه پرداخت |
-| **زبان‌های اصلی** | `Python` · `JavaScript (ES6+)` · `SQL` | کدنویسی تمیز، ماژولار، ایمن در برابر Race Condition و تست‌شده |
-| **محیط استقرار** | `Ubuntu VPS` · `Nginx` · `Gunicorn` · `systemd` | دیپلوی امن با SSL، مدیریت پروسه‌ها، مانیتورینگ و رفع خطا |
+- 🔭 Currently rebuilding an **ERP + CRM platform**
+- 💳 Experienced with payment gateways, signed webhooks and race-safe wallet logic
+- 🌍 Open to **remote work** and relocation
 
----
+## Dashboard
 
-## 🛠 پشته فنی و توانمندی‌های کلیدی
+| Experience | Focus | Deployment | Availability |
+| :---: | :---: | :---: | :---: |
+| **4+ years** of Python | **Django** backends | **Linux** servers | **Remote** / relocation |
 
-| حوزه تخصصی | ابزارها و فناوری‌ها |
-| :--- | :--- |
-| **بک‌اند و فریمورک‌ها** | `Python 3.12` · `Django` · `Django REST Framework` · `FastAPI` · `Flask` |
-| **پایگاه داده و صف** | `PostgreSQL` · `MySQL` · `Redis` · `Celery` · `SQLite` |
-| **هوش مصنوعی و یکپارچه‌سازی** | `Google Gemini API` · `Claude API` · `OpenAI / Perplexity API` · `Webhook & IPN` |
-| **سرور، شبکه و DevOps** | `Linux (Ubuntu)` · `Nginx` · `Gunicorn` · `systemd` · `Docker` · `Cloudflare` · `Git` |
-| **فرانت‌اند و نمایش داده** | `HTML5` · `CSS3` · `Tailwind CSS` · `Bootstrap 5` · `JavaScript` · `Chart.js` |
-
----
-
-## 🚀 پروژه‌های شاخص و سامانه‌های عملیاتی
-
-### 📈 پلتفرم کپی‌ترید و داشبورد تحلیلی ([metacopytrader.com](https://metacopytrader.com) / [platformcopytrade.com](https://platformcopytrade.com))
-* **پشته فنی:** `Python` · `Django` · `PostgreSQL` · `Nginx` · `Gunicorn` · `Chart.js`
-* **توانمندی‌های کلیدی:**
-  * پیاده‌سازی منطق محاسبه و حفظ سود و زیان (`PnL`) هنگام افزایش سرمایه در موقعیت‌های فعال.
-  * کنترل همزمانی تراکنش‌ها با `select_for_update()` و تراکنش‌های اتمیک برای جلوگیری از خطای هم‌زمانی.
-  * یکپارچه‌سازی درگاه‌های پرداخت و پردازش وب‌هوک‌ها همراه با لاگ‌گیری و مدیریت خطاهای شبکه.
-  * پیکربندی `Nginx` و `systemd` همراه با صفحه وضعیت نگهداری برای استقرار پایدار.
-
-### 🏡 سامانه رزرو اقامتگاه عموجا ([amoja.ir](https://amoja.ir))
-* **پشته فنی:** `Python` · `Django` · `Google Gemini API` · `Bootstrap 5`
-* **توانمندی‌های کلیدی:**
-  * جستجو، دسته‌بندی و رزرو ویلا، سوئیت و اقامتگاه‌ها با معماری ماژولار.
-  * دستیار هوشمند پشتیبانی و راهنمای سفر مبتنی بر مدل‌های Gemini.
-  * طراحی واکنش‌گرا برای استفاده روان در موبایل و دسکتاپ.
-
-### 🤖 بات محتوای هوشمند تلگرام ([eazy-python-ai-bot](https://github.com/MohammadSalkhorde/eazy-python-ai-bot))
-* **پشته فنی:** `Python` · `aiogram` · `Google Gemini API` · `MySQL` · `SQLAlchemy` · `APScheduler`
-* **توانمندی‌های کلیدی:**
-  * زمان‌بندی خودکار انتشار محتوا در کانال‌ها و گروه‌ها با `APScheduler`.
-  * تولید محتوای متنوع با پرامپت‌های ساختاریافته و ذخیره وضعیت کاربران در دیتابیس.
-
----
-
-## 📦 سایر مخازن متن‌باز منتخب
-
-<details>
-<summary><b>🛒 ProShop — سیستم فروشگاه اینترنتی و API با DRF</b></summary>
-<br>
-
-* **فناوری‌ها:** `Django` · `Django REST Framework` · `MySQL` · `ZarinPal` · `Kavenegar`
-* **ویژگی‌ها:** احراز هویت با کد یک‌بارمصرف (`OTP`)، مدیریت سفارش‌ها و پرداخت، و APIهای استاندارد.
-* **مخزن:** [github.com/MohammadSalkhorde/shop_project](https://github.com/MohammadSalkhorde/shop_project)
-</details>
-
-<details>
-<summary><b>🥦 SuperShop — سامانه سوپرمارکت آنلاین</b></summary>
-<br>
-
-* **فناوری‌ها:** `Django` · `Python` · `MySQL` · `Bootstrap`
-* **ویژگی‌ها:** دسته‌بندی محصولات، سبد خرید، احراز هویت پیامکی و پیگیری سفارش.
-* **مخزن:** [github.com/MohammadSalkhorde/online-supermarket](https://github.com/MohammadSalkhorde/online-supermarket)
-</details>
-
-<details>
-<summary><b>📱 NumberPro — پنل مدیریت شماره مجازی</b></summary>
-<br>
-
-* **فناوری‌ها:** `Django 5` · `NumberLand API` · `MySQL`
-* **ویژگی‌ها:** اتصال به API سرویس‌دهنده، مدیریت نشست‌های کاربری و کنترل وضعیت درخواست‌ها.
-* **مخزن:** [github.com/MohammadSalkhorde/NumberPro](https://github.com/MohammadSalkhorde/NumberPro)
-</details>
-
----
-
-## 🎓 مدارک و دوره‌های آموزشی
-
-* **CS50x: Introduction to Computer Science** — دانشگاه هاروارد ([مشاهده گواهی](https://cs50.harvard.edu/certificates/13706a13-8d20-4b62-9227-203fb5d26c6c))
-* **CS50P: Programming with Python** — دانشگاه هاروارد ([مشاهده گواهی](https://cs50.harvard.edu/certificates/99bf8acd-50ae-43bb-b4c7-bad96d506c3c))
-* **دوره جامع Git، GitHub و GitLab** — فرادرس ([مشاهده گواهی](https://faradars.org/verify/44B7B455))
-* **دوره پیشرفته جنگو (`Django`)** — آکادمی درسمن (شناسه: `0009053580`)
-* **دوره پیشرفته پایتون (`Python`)** — آکادمی درسمن (شناسه: `0008053580`)
-
----
-
-## 📬 راه‌های ارتباطی
-
-* **ایمیل:** [m.salkhorde444@gmail.com](mailto:m.salkhorde444@gmail.com)
-* **لینکدین:** [linkedin.com/in/mohammad-salkhorde-a13767385](https://www.linkedin.com/in/mohammad-salkhorde-a13767385)
-* **تلگرام:** [@md80b](https://t.me/md80b)
-* **وب‌سایت شخصی:** [mohammad-salkhorde.ir](https://mohammad-salkhorde.ir)
+## Tech Stack
 
 <div align="center">
-  <sub>آماده همکاری در پروژه‌های بک‌اند، یکپارچه‌سازی API و هوش مصنوعی، و سفارش‌های فنی حرفه‌ای.</sub>
+
+**Backend**
+
+<img src="https://skillicons.dev/icons?i=python,django,fastapi,flask" alt="Python, Django, FastAPI, Flask">
+
+**Data**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,sqlite" alt="PostgreSQL, MySQL, Redis, SQLite">
+
+**DevOps and Frontend**
+
+<img src="https://skillicons.dev/icons?i=linux,nginx,docker,cloudflare,git,js,html,css" alt="Linux, Nginx, Docker, Cloudflare, Git, JavaScript, HTML, CSS">
+
+</div>
+
+## Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📣 [Telegram Ad Manager](https://github.com/MohammadSalkhorde/telegram-ad-manager)
+Publishes and schedules multi-message ads across channels, resumes safely after restarts and rewrites copy with Gemini.
+
+`Python` `Aiogram` `Gemini` `pytest`
+
+</td>
+<td width="50%" valign="top">
+
+### 🛍️ [ProShop](https://github.com/MohammadSalkhorde/ecommerce-platform)
+E-commerce platform with SMS authentication, cart, checkout, ZarinPal payments and an admin panel.
+
+`Django` `DRF` `MySQL`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎓 [University Enrollment](https://github.com/MohammadSalkhorde/university-enrollment-system)
+Role-based course registration with prerequisite, capacity, credit-limit and time-conflict validation.
+
+`Django` `DRF` `JWT`
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 [AI Content Bot](https://github.com/MohammadSalkhorde/ai-content-bot)
+Generates and publishes scheduled Telegram channel content.
+
+`Aiogram` `Gemini` `SQLAlchemy` `APScheduler`
+
+</td>
+</tr>
+</table>
+
+**Client work:** [Trading platform](https://metacopytrader.com) with crypto payments, atomic transactions and row-level locking.
+
+## 3D Contributions
+
+<div align="center">
+
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution calendar" width="100%">
+
+</div>
+
+## Certifications
+
+- [CS50x: Introduction to Computer Science](https://cs50.harvard.edu/certificates/13706a13-8d20-4b62-9227-203fb5d26c6c), Harvard University
+- [CS50P: Programming with Python](https://cs50.harvard.edu/certificates/99bf8acd-50ae-43bb-b4c7-bad96d506c3c), Harvard University
+- [Git, GitHub and GitLab](https://faradars.org/verify/44B7B455), Faradars
+
+<div align="center">
+
+**Have a backend project or an open role?** [Let's talk](mailto:m.salkhorde444@gmail.com).
+
 </div>
