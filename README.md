@@ -83,7 +83,7 @@ Generates and publishes scheduled Telegram channel content.
 </tr>
 </table>
 
-**Client work:** [Trading platform](https://metacopytrader.com) with ~850 active users, crypto payments, atomic transactions and row-level locking.
+**Client work:** Freelance work on a financial platform with a crypto wallet: payment gateway integration, atomic transactions and row-level locking.
 
 ## 3D Contributions
 
