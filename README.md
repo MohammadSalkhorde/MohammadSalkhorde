@@ -4,8 +4,7 @@
 
 <br>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mohammad-salkhorde.ir)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/mohammad-salkhorde-a13767385)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/mohammad-salkhorde/)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/md80b)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:m.salkhorde444@gmail.com)
 
@@ -13,7 +12,7 @@
 
 ## About
 
-I have been programming in Python for **4+ years** and build backend systems with Django. My focus is the part that must not break: payments, webhooks, concurrent transactions and production deployment.
+I have been programming in Python for **4+ years** and build backend systems with Django. I currently work at **SDAD** (Dubai-based) and take on freelance projects. My focus is the part that must not break: payments, webhooks, concurrent transactions and production deployment.
 
 - 🔭 Currently rebuilding an **ERP + CRM platform**
 - 💳 Experienced with payment gateways, signed webhooks and race-safe wallet logic
@@ -78,13 +77,13 @@ Role-based course registration with prerequisite, capacity, credit-limit and tim
 ### 🤖 [AI Content Bot](https://github.com/MohammadSalkhorde/ai-content-bot)
 Generates and publishes scheduled Telegram channel content.
 
-`Aiogram` `Gemini` `SQLAlchemy` `APScheduler`
+`python-telegram-bot` `Gemini` `SQLAlchemy` `APScheduler`
 
 </td>
 </tr>
 </table>
 
-**Client work:** [Trading platform](https://metacopytrader.com) with crypto payments, atomic transactions and row-level locking.
+**Client work:** [Trading platform](https://metacopytrader.com) with ~850 active users, crypto payments, atomic transactions and row-level locking.
 
 ## 3D Contributions
 
